@@ -1,0 +1,9 @@
+{
+  "name": "asopro-backend",
+  "build": {
+    "command": "npm install"
+  },
+  "start": {
+    "command": "node index.js"
+  }
+}

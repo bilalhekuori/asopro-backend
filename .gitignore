@@ -1,0 +1,10 @@
+node_modules/
+.env
+*.log
+.DS_Store
+.vercel
+*.zip
+test-*.js
+appstorespy-collector.js
+server.js
+*.md
